@@ -1,0 +1,6 @@
+{
+  "name": "Nemesis Arena",
+  "description": "A fast-paced 2D top-down sci-fi boss-fight arena game powered by adaptive Gemini AI bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

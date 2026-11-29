@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Nemesis Arena</string>
+    <string name="hangar_title">NEMESIS ARENA</string>
+    <string name="hangar_subtitle">ADAPTIVE AI COMBAT SIMULATOR</string>
+    <string name="btn_next_boss">NEXT BOSS (AI GENERATE)</string>
+    <string name="btn_boss_archive">BOSS ARCHIVE</string>
+    <string name="btn_telemetry_logs">COMBAT LOGS</string>
+    <string name="btn_engage_now">ENGAGE NOW</string>
+    <string name="btn_fire">FIRE</string>
+    <string name="btn_dash">DASH</string>
+    <string name="btn_retry_boss">RETRY BOSS</string>
+    <string name="btn_next_nemesis">NEXT NEMESIS (AI ADAPT)</string>
+    <string name="btn_return_hangar">RETURN TO HANGAR</string>
+</resources>
